@@ -11,11 +11,7 @@ Technologist in Systems Analysis and Development. Currently focusing in **backen
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:brunodaymes@gmail.com)
 
 
-### • Currently focusing:
-
-[![My Skills](https://skillicons.dev/icons?i=java,postgres,kafka,docker,aws)](https://skillicons.dev)
-
-`Java`, `SQL`, `Kafka`, `Docker`, `AWS`
+@descobriu | @glishup | @moltweb | @video-creator | more...
 
 ---
 
