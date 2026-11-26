@@ -4,11 +4,14 @@
 
 ## 🌐 Socials:
 
+brunodaymes.com | @brunodaymes
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=portfolio&logoColor=white)](https://www.eobrunodias.com.br) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eobrunodias) 
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/eobrunodias)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:brunodaymes@gmail.com)
 
+---
 
 @descobriu | @glishup | @moltweb | @video-creator | more...
 
@@ -17,9 +20,11 @@
 ```json
 {
   "knowledges": {
+    "isAiNative: true,
     "programmingLanguages": ["JavaScript", "TypeScript", "Java"],
-    "frontend": ["HTML", "CSS", "React", "Next.js", "SASS", "Styled-Components", "Tailwind", "Figma", "Photoshop"],
-    "backend": ["Node.js", "Express.js", "Nest.js", "Prisma", "Postgres", "MySQL", "MongoDB", "Docker", "Git", "GitHub Actions"]
+    "frontend": ["HTML", "CSS", "React", "Next.js", "SASS", "Styled-Components", "Tailwind", "Figma", "Paper", "Photoshop"],
+    "backend": ["Java", SpringBoot", "Quarkus", "Node.js", "Express.js", "Nest.js", "Prisma", "Postgres", "MySQL", "MongoDB", "Swagger"],
+    "infra": ["Docker", "Git", "GitHub Actions", "AWS", "Bash"]
   }
 }
 ```
