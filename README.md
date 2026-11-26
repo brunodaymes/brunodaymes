@@ -19,11 +19,11 @@ brunodaymes.com | @brunodaymes
 
 ```json
 {
-  "knowledges": {
+  "knowledge": {
     "isAiNative": true,
     "programmingLanguages": ["JavaScript", "TypeScript", "Java"],
-    "frontend": ["HTML", "CSS", "React", "Next.js", "SASS", "Styled-Components", "Tailwind", "Figma", "Paper", "Photoshop"],
-    "backend": ["Java", "SpringBoot", "Quarkus", "Node.js", "Express.js", "Nest.js", "Prisma", "Postgres", "MySQL", "MongoDB", "Swagger"],
+    "frontend": ["HTML", "CSS", "React", "Next.js", "SASS", "Styled-Components", "Tailwind CSS", "Figma", "Paper", "Photoshop"],
+    "backend": ["Java", "Spring Boot", "Quarkus", "Node.js", "Express.js", "NestJS", "Prisma", "PostgreSQL", "MySQL", "MongoDB", "Swagger"],
     "tests": "yes, too much :)",
     "infra": ["Docker", "Git", "CI/CD", "GitHub Actions", "AWS", "Bash"]
   }
