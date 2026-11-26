@@ -20,11 +20,12 @@ brunodaymes.com | @brunodaymes
 ```json
 {
   "knowledges": {
-    "isAiNative: true,
+    "isAiNative": true,
     "programmingLanguages": ["JavaScript", "TypeScript", "Java"],
     "frontend": ["HTML", "CSS", "React", "Next.js", "SASS", "Styled-Components", "Tailwind", "Figma", "Paper", "Photoshop"],
-    "backend": ["Java", SpringBoot", "Quarkus", "Node.js", "Express.js", "Nest.js", "Prisma", "Postgres", "MySQL", "MongoDB", "Swagger"],
-    "infra": ["Docker", "Git", "GitHub Actions", "AWS", "Bash"]
+    "backend": ["Java", "SpringBoot", "Quarkus", "Node.js", "Express.js", "Nest.js", "Prisma", "Postgres", "MySQL", "MongoDB", "Swagger"],
+    "tests": "yes, too much :)",
+    "infra": ["Docker", "Git", "CI/CD", "GitHub Actions", "AWS", "Bash"]
   }
 }
 ```
