@@ -1,5 +1,4 @@
-## Hey, I'm Bruno Dias! 👋 
-Technologist in Systems Analysis and Development. Currently focusing in **backend** using **Node.js/Java** ecosystem. Welcome. Feel free to exchange experiences!
+## Hey, I'm Bruno Daymes! 👋 
 
 **Where can i improve? Feel free to contribute, I'm always willing to improve. :)**
 
